@@ -104,3 +104,46 @@ Damit stellt man die Feinheiten des Betriebssystems ein
 - Anpassen der Speicherkonfiguration
 - Das SPI-Kernelmodul aktivieren
 - Den Audioausgang wählen
+
+# 4. Software Pakete und Installation
+
+raspbian wird mit ganz vielen funktionsfähigen Programmen ausgeliefert. Diese kann man aus dem Internet nachladen. Natürlich geht das nur, wenn man mit dem Internet verbunden ist. Zum Beispiel kannst Du 
+
+arduino Entwicklungsumgeben installieren
+
+    sudo apt-get install arduino
+
+firefox Browser (iceweasel in raspbian) installieren
+
+    sudo apt-get install iceweasel
+
+## 4.1 Software Paket Datenbank pflegen
+
+Damit man immer auf dem neuesten Stand der Software Pakete ist musst Du regelmäßig folgende Schritte durchführen
+
+Die Liste der vorhandenen Software Pakete auf dem neuesten Stand halten
+
+    sudo apt-get update
+
+Die Software, die schon installiert ist (auch Pakete des Betriebssystems selber) auf den neuesten Stand bringen. Das ist wie beim Windows update.
+
+    sudo apt-get upgrade
+
+Pakete, die durch Änderungen in den Abhängigkeiten nicht mehr benötigt werden, deinstallieren
+
+    sudo apt-get autoremove
+
+In unserem Kurs haben wir die komfortable Variante über die grafische Oberfläche gewählt. Dazu müssen wir ein neues Programm installieren **synaptic**
+
+    sudo apt-get install synaptic
+    sudo synaptic &
+
+## 4.2 Software Pakete installieren und deinstallieren
+
+**Installation**
+
+    sudo apt-get install {Paketname}
+
+**Deinstallieren**
+
+    sudo apt-get remove {Paketname}

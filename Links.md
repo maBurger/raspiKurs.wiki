@@ -3,12 +3,13 @@ Hier gibts es viele spannende Links
 ## raspberry pi
 
 + Offizielle raspberry pi Seite http://www.raspberrypi.org
-+ Deutsche Seite Raspberry Pi Guide http://raspberrypiguide.de/
++ Deutsche Seite raspberry pi Guide http://raspberrypiguide.de/
 + wikipedia richtig viele Informationen https://de.wikipedia.org/wiki/Raspberry_Pi
++ Rastrack Wo gobt es überall raspberry pi? http://http://rastrack.co.uk/
 
 ## raspbian
 
-+ Offizielle homepahe von raspbian https://www.raspbian.org/
++ Offizielle homepage von raspbian https://www.raspbian.org/
 
 ## Magazine
 
