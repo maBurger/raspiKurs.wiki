@@ -1,5 +1,9 @@
 # Raspberry Pi Kurs VHS Technikschule Esslingen
+<<<<<<< HEAD
 ![Logo](https://github.com/maBurger/raspbiKurs/wiki/assets/Raspi.png "Optional title")
+=======
+![Logo](https://github.com/maBurger/raspiKurs/wiki/assets/raspberryPi2.png "Optional title")
+>>>>>>> f881b079f70b909986f318ac2ad2c7655833e976
 Das Logo des raspberry ist eine Himbeere. (raspberry Englisch = Himbeere)
 
 # A. raspberry PI Was ist das eigentlich?
