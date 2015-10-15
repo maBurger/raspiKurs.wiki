@@ -10,7 +10,7 @@ Experimentieren und Programmieren von Computern zu bewegen.
 Der raspberry ist ein kompletter PC auf einer Platine, die etwas so groß ist wie eine Scheckkarte.
 
 Du kannst mit der kleinen Beere viele tolle Sachen machen.
-[25 beeindruckende Projekte][25Projekte]
+[25 beeindruckende Projekte](http://t3n.de/news/raspberry-pi-projekte-434138/)
 
 # B. Unboxing des raspberry pi2
 
@@ -24,7 +24,7 @@ Mit den folgenden Links kannst Du erste wichtige Informationen abrufen.
 
 ## 1.1 SD Karte Vorbereiten
 Auf die SD Karte muss das Betriebssystem installiert werden und der raspberry Pi muss die Karte lesen können. Deshalb müssen wir die Karte speziell formatieren.
-Das machen wir mit den Programm [SD Formater 4.0][KartenFormat], das man aus dem Internet laden kann
+Das machen wir mit den Programm [SD Formater 4.0](https://www.sdcard.org/downloads/formatter_4/), das man aus dem Internet laden kann
 
 ***Vorgehensweise***
 
@@ -78,6 +78,29 @@ Wir haben besprochen, dass es grundsätzlich zwei unterschiedliche Arten gibt, w
 ## 2.1 Direkter Betrieb
 
 Siehe Kapitel 1.3 Erster Start des raspberry pi.
-In diesem Modus haben wir am ersten Kurstag gearbeitet. Im Bild oben ist es Setup 1.
+In diesem Modus haben wir am ersten Kurstag gearbeitet. Im Bild oben ist es **Setup 1**.
 
 ## 2.2 Netzwerk Betrieb
+
+Den Netzwerkbetrieb besprechen wir an unserem zweiten Tag.
+
+# 3. Optimieren des Betriebssystems raspbian
+
+In einem LXTerminal eingeben
+
+    sudo raspi-config
+
+Damit stellt man die Feinheiten des Betriebssystems ein
+
+- Nutzen des gesamten Speichers Ihrer SD-Karte
+- Ändern Ihres Passworts
+- Start des Desktop aktivieren
+- Ändern der Tastaturbelegung und der Ländereinstellung
+- Einstellen von Zeitzone, Zeit und Datum
+- Die Pi-Kamera aktivieren
+- Den Pi zu Rastrack hinzufügen
+- Den Pi beschleunigen (Overclocking)
+- Konfigurieren des Overscan-Modus
+- Anpassen der Speicherkonfiguration
+- Das SPI-Kernelmodul aktivieren
+- Den Audioausgang wählen

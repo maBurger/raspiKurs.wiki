@@ -1,3 +1,8 @@
 # Welcome to the raspiKurs wiki!
 
-Hier gehts ab.
+Hier findest Du die Informationen zu den Kurs Tagen
+
+| Info | Link |
+| ---: | :--- |
+| Tag1 | [Präsenstag 1](https://github.com/maBurger/raspiKurs/wiki/Tag1) |
+| Links | [Informationen im Internet](https://github.com/maBurger/raspiKurs/wiki/Tag1) |
