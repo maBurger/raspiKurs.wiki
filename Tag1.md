@@ -1,9 +1,9 @@
 # Raspberry Pi Kurs VHS Technikschule Esslingen
-![Logo](https://github.com/maBurger/raspbiKurs/wiki/assets/raspberryPi2.png "Optional title")
+![Logo](https://github.com/maBurger/raspbiKurs/wiki/assets/Raspi.png "Optional title")
 Das Logo des raspberry ist eine Himbeere. (raspberry Englisch = Himbeere)
 
 # A. raspberry PI Was ist das eigentlich?
-![Der raspberryPi2](./raspberryPi2.png "the raspberry Pi2")
+![Der raspberry pi2](https://github.com/maBurger/raspbiKurs/wiki/assets/raspberryPi2.jpg "the raspberry pi2")
 
 Der raspberry pi wurde in England aus Komponenten von android Handys entwickelt mit dem Ziel wieder mehr Jugendliche und Erwachsene zum 
 Experimentieren und Programmieren von Computern zu bewegen.
@@ -31,7 +31,7 @@ Das machen wir mit den Programm [SD Formater 4.0][KartenFormat], das man aus dem
 + Stecke den SD Karten Leser in eine **USB 2.0** Buchse.
 + Stecke die SD Karte in den Leser. du musst auf die richtige Ausrichtung achten.
 + Starte das Programm SD Formater und wähle das richtige Laufwerk aus. Unter {Option} Quick Format auswählen. Und die Formatierung starten.
-![Formater](./SDFormater.PNG "Screenshot der Software")
+![Formater](https://github.com/maBurger/raspbiKurs/wiki/assets/SDFormater.PNG "Screenshot der Software")
 Die SD Karte müssen wir noch stecken lassen.
 
 ## 1.2 Betriebssystem aussuchen
@@ -55,7 +55,7 @@ raspbian basiert auf der Linux Distribution **Debian**. raspbian macht alles, da
 
 + Packe die NOOBS Zip Datei auf Deinem PC aus.
 + Kopiere alle Dateien, die Du aus der ZIP Datei entpackt hast auf das Laufwerk der SD Karte.
-![NOOBS Zip](./NOOBS_Zip.PNG "alle NOOBS Dateien")
+![NOOBS Zip](https://github.com/maBurger/raspbiKurs/wiki/assets/NOOBS_Zip.PNG "alle NOOBS Dateien")
 + Warte bis alle Dateien auf die SD-Karte kopiert wurden. Dann entferne die SD Karte sicher.
 + Stecke die SD Karte in den raspberryPi.
 
@@ -73,7 +73,7 @@ raspbian basiert auf der Linux Distribution **Debian**. raspbian macht alles, da
 
 Wir haben besprochen, dass es grundsätzlich zwei unterschiedliche Arten gibt, wie man den raspberry verwenden kann.
 
-![Betriebsarten](./2015-10-10Setups.jpg "Wie betriebe ich meinen raspberry?")
+![Betriebsarten](https://github.com/maBurger/raspbiKurs/wiki/assets/2015-10-10Setups.jpg "Wie betriebe ich meinen raspberry?")
 
 ## 2.1 Direkter Betrieb
 
