@@ -165,16 +165,19 @@ wählen.
 
 ## 5.3 Wichtige Linux Befehle für Netzwerk
 
-***ifconfig***
+**ifconfig**
+
 BESCHREIBUNG
 Ifconfig  wird  benutzt  um  kernel-residente Netzwerksschnittstellen zu konfigurieren. Es wird zur Systemstartzeit verwendet, um die Schnittstellen nach Notwendigkeit zu initialisieren. Danach wird es üblicherweise nur zur Fehlersuche oder zur Verfeinerung der Systemkonfiguration verwendet.
 
 Wenn keine Argumente angegeben werden, dann zeigt ifconfig den Zustand der Augenblicklich aktiven Netzwerksschnittstellen. Wird ein einzelne Schnittstellenargument angegeben, so  zeigt  es  nur den  Zustand der angegebenen Netzwerksschnittstelle an. Wird ein einzelne -a Option angegeben, zeigt es den Zustand aller Schnittstellen an, selbst wenn diese inaktiviert sind. Ansonsten konfiguriert ifconfig eine Schnittstelle.
 
-***ping***
+**ping**
+
 Mit ping werden kleine Datenpakete über das Internet zu einem entfernten Rechner geschickt. Dieser muss antworten. Über die Reaktionsgeschwindigkeit kann man feststellen, wie schnelle die Verbindung mit dem Rechner ist und ob der Rechner überhaupt angeschaltet ist.
 
-***pstree***
+**pstree**
+
 Mit diesem Befehl wird ein Baum der Prozesse, die auf dem raspi laufen angezeigt:
 
     pstree
@@ -224,7 +227,8 @@ Das kann manchmal ganz hilfreich sein, wenn man feststellen möchte, was auf dem
 
 Jedes Programm, dass Du startest hat mindestens einen Prozess und muss in der pstree enthalten sein.
 
-***ps -xa***
+**ps -xa**
+
 Mit diesem Befehl bekommst Du noch mehr über die Prozesse heraus.
 
     ps ax
@@ -267,14 +271,16 @@ Mit diesem Befehl bekommst Du noch mehr über die Prozesse heraus.
 
 Ganz wichtig für den nächsten Befehl ist die **PID** Process ID. Diese findest Du in der ersten Spalte.
 
-***kill***
+**kill**
+
 Mit **kill** können Prozesse gestoppt werden. Das ist nützlich, wenn ein Programm / Prozess nicht mehr reagiert.
 
     kill 7519
 
 Das Programm gibt keine Rückmeldung, du siehst nur, dass zum Beispiel das Fenster verschwindet.
 
-***passwd***
+**passwd**
+
 Nachdem wir gelernt haben, dass man sich mit den richtigen Tools ganz schnell auf einen anderen Rechner aufschalten kann, wird klar, das der Benutzer und das Passwort sehr wichtig sind. Also das Standard Passwort des Benutzers *pi*
 sollte von jedem geändert werden. Das geht mit dem Befehl
 
