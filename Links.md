@@ -15,6 +15,7 @@ Hier gibts es viele spannende Links
 
 + raspberrypi Geek http://www.raspberry-pi-geek.de/
 + MagPi englisches Heft kostenlos als PDF https://www.raspberrypi.org/magpi/
++ Blog zum Buch Raspberry Pi, Das umfassende Handbuch http://pi-buch.info/
 
 ## Projekte
 
