@@ -284,3 +284,4 @@ http://www.python-kurs.eu/kurs.php Kurs in Deutsch
 http://pythonbooks.revolunet.com/ Eine Liste von freien Python Büchern (Englisch)
 https://projects.drogon.net/raspberry-pi/wiringpi/ Die wiringPi Biliothek.
 http://ipython.org/ Die ipython interaktive Eingabe (shell)
+https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf Referenz Karte für python3
