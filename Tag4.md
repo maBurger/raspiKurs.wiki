@@ -15,7 +15,7 @@ Das sind alles Distributionen, d.h. es sind komplette Betriebssysteme wie das, w
 
 Diese Distributionen starten direkt in die Oberfläche von Kodi ohne dass man irgendwelche anderen Programme laufen lassen kann.
 
-Diese Distributionen sind in **NOOBS** enthalten und können über den beschriebenen Weg installiert werden (siehe Tag1).
+Diese Distributionen sind in **NOOBS** enthalten und können über den beschriebenen Weg installiert werden (siehe Tag1). Wir haben besprochen, dass es eventuell am besten ist eine neue SD Karte zu kaufen und OpenELEC zu installieren. Dann startet Kodi sofort nach dem Neustart.
 
 Diese Distributionen empfehlen sich, wenn man wirklich nur ein Multi Media Center auf dem Raspberry laufen lassen möchte. Sie sind dafür optimiert.
 
@@ -46,9 +46,27 @@ Wir können auch zusätzliche add-ons installieren. Welche es gibt sehen wir wen
 
 ## Externe Festplatte anschließen
 
-An den raspberry können ganz einfach externe USB Festplatten angeschlossen werden. Im Normalfall einfach in den USB einstecken und das rasbian findet die Festplatte und stellt sie im Ordnerbaum bereit.
+An den raspberry können ganz einfach externe USB Festplatten angeschlossen werden. Das funktioniert auch mit USB Sticks. Im Normalfall einfach in den USB einstecken und das rasbian findet die Festplatte und stellt sie im Ordnerbaum bereit.
 
 Inhalte von der externen Festplatte können jetzt in Kodi integriert werden.
+
+## Musik zu Kodi hinzufügen
+
+Musik von der Festplatte kannst Du in die Kodi Datenbank integrieren und dann auch abspielen.
+
+Menü Musik
+Dateien
+Musik hinzufügen
+In den neuen Quellen den USB Stick finden
+unten ist der OK Knopf
+
+## Kodi Apps
+
+Kodi Apps kannst Du installieren, um den Funktionsumfang von Deinem Media Center zu erweitern. Zum Beispiel kannst Du 
+
++ youtube
++ musicbrains
++ und vieles mehr installieren
 
 ## Fernsteuerung über das Netzwerk
 
@@ -58,18 +76,25 @@ Es sollte ganz einfach sein Kodi über eine Handy App (apple oder android) fern 
 
 Hier muss man darauf achten, dass die IP Adresse und der Port übereinstimmt. Wenn man in den Einstellungen nichts am Port ändert sollte es automatisch funktionieren.
 
+Die Konfiguration von Kodi findest Du unter den Einstellungen und kannst Du dann in der App einstellen. Dann funktioniert die Verbindung auf jeden Fall.
+
 ### Web Schnittstelle
 
 Es geht auch über einen anderen Rechner mit dem Internet Browser.
-Im Internet Browser 
+Im Internet Browser die folgende Adresse einstellen.
 
-    http://ip-addresse_Kodi:8080
+    http://ip-adresse_kodi:8080
+    oder
+    http://ip-adresse_kodi
 
 Von dort können die unterschiedlichen Funktionen gesteuert werden.
 
 ### Fernbedienung
 
-Das geht über das Modul **LIRC**. Natürlich muss man auch noch Hardware auf dem raspbi installieren.
+Mit etwas zusätzlicher Hardware, die man an die GPIO Schnittstelle anschließt, kannst Du Kodi mit einer normalen Fernseher Fernbedingung fernsteuern.
+Das geht über das Modul **LIRC**.
+
+http://powerpi.de/so-richtest-du-dir-perfekt-deine-fernbedienung-in-kodi-ein-teil-2/
 
 ## UPnP
 
