@@ -118,9 +118,13 @@ Dieses Bild zeigt wie ein privates Netzwerk, zum Beispiel bei Dir zu Hause ausse
 
 Auf dem raspberry fernen Rechner ( von hier aus möchtest Du den raspi fernsteuern) muss eine zusätzliche Software installiert werden.
 
-**mobaxterm** bietet uns alles was wir brauchen:
+**mobaxterm** bietet uns alles was wir brauchen auf dem Windows Rechner:
 http://mobaxterm.mobatek.net/
 Download --> Home Edition
+
+**ssh** steht für Secure Shell und ist ein Programm unter linux. Damit kann man sich von einem Linux Rechner aus (also auch von Deinem raspberry pi) auf andere Rechner verbinden
+
+    ssh ip-adresse
 
 .....
 
@@ -290,3 +294,8 @@ sollte von jedem geändert werden. Das geht mit dem Befehl
     Geben Sie ein neues UNIX-Passwort ein: 
     Geben Sie das neue UNIX-Passwort erneut ein: 
     passwd: Passwort erfolgreich geändert
+
+
+**sudo**
+
+steht für superuser do. Damit können linux Befehle als Administrator ausgeführt werden. Manchmal ist das Ausführen eines Befehls nur als superuser erfolgreich.
