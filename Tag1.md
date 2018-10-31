@@ -7,7 +7,7 @@ Das Logo des raspberry ist eine Himbeere. (raspberry Englisch = Himbeere)
 
 Der raspberry pi wurde in England aus Komponenten von android Handys entwickelt mit dem Ziel wieder mehr Jugendliche und Erwachsene zum 
 Experimentieren und Programmieren von Computern zu bewegen.
-Der raspberry ist ein kompletter PC auf einer Platine, die etwas so groß ist wie eine Scheckkarte.
+Der raspberry ist ein kompletter PC auf einer Platine, die etwa so groß ist wie eine Scheckkarte.
 
 Du kannst mit der kleinen Beere viele tolle Sachen machen.
 [25 beeindruckende Projekte](http://t3n.de/news/raspberry-pi-projekte-434138/)
