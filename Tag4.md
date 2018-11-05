@@ -26,8 +26,8 @@ Mehr Information findest Du im [Kodi Wiki][KodiWiki]
 
 Wir haben Glück, das Multi Media Center **Kodi** ist in unseren Paketquellen schon enthalten. D.h. wir können über apt-get oder synaptic die Installation vornehmen.
 
-    sudo apt-get update
-    sudo apt-get install kodi
+    pi@raspberry:~# sudo apt update
+    pi@raspberry:~# sudo apt install kodi
 
 Und schon fertig.
 
@@ -35,7 +35,7 @@ Und schon fertig.
 
 Wir können auch zusätzliche add-ons installieren. Welche es gibt sehen wir wenn wir das Paketmanagement durchsuchen:
 
-    sudo apt-cache search kodi
+    pi@raspberry:~#  sudo apt search kodi
 
 ## Kodi erster Start und Konfiguration
 
@@ -104,9 +104,9 @@ Es sind mehrere standardisierte Netzwerkprotokolle um unterschiedliche Geräte m
 siehe auch **DLNA** Digital Living Network Alliance. Das kann man auf allen neuen Fernsehern oder auch auf den Smartphones lesen. Damit ist es möglich mit allen diesen Geräten eine Verbindung herzustellen.
 
 
-[XBian]: http://www.xbian.org/
+[XBian]: https://www.xbian.org/
 [OSMC]: https://osmc.tv/
-[OpenElec]: http://openelec.tv/
-[Kodi]: http://kodi.tv/
-[Kodi_Install]: http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Raspberry_Pi
-[KodiWiki]: http://kodi.wiki/view/Main_Page
+[OpenElec]: https://openelec.tv/
+[Kodi]: https://kodi.tv/
+[Kodi_Install]: https://kodi.wiki/view/HOW-TO:Install_Kodi_on_Raspberry_Pi
+[KodiWiki]: https://kodi.wiki/view/Main_Page
