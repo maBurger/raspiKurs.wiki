@@ -5,6 +5,7 @@
     pi@raspberry:~# sudo apt install git
 
 **Beispielsoftware für den Kurs installieren**
+
     pi@raspberry:~# mkdir src
     pi@raspberry:~# cd src
     pi@raspberry:~# git clone https://github.com/maBurger/raspiKurs.git
@@ -65,27 +66,27 @@ Python übernimmt die Zuordnung der Variablentypen automatisch für euch.
 
 Folgende wichtigen Dinge kann man mit Strings machen
 
-- Index, jedes Zeichen kann einzeln angesprochen werden
+Index, jedes Zeichen kann einzeln angesprochen werden
 
     >>> "Eine Zeichenkette"[0]
     'E'
 
-- Index negativ, also von hinten Anfangen
+Index negativ, also von hinten Anfangen
 
     >>> "Ein String"[-1]
     'g'
 
-- Zusammensetzen, funktioniert mit '+'
+Zusammensetzen, funktioniert mit '+'
 
     >>> "abcdef" + "gh"
     'abcdefgh'
 
-- Multiplikation:
+Multiplikation:
 
     >>> "Eine Zeichenkette" * 3
     'Eine ZeichenketteEine ZeichenketteEine Zeichenkette'
 
-- Slicing (zerschneiden), string[2:4] gibt die Zeichen mit dem Index 2 - 3 zurück
+Slicing (zerschneiden), string[2:4] gibt die Zeichen mit dem Index 2 - 3 zurück
 
     >>> "123abc456"[3:5]
     'abc'
@@ -240,12 +241,13 @@ Jetzt ist es natütlich interessant welche Module in python vorhanden sind. Das 
     help()  #man geht in den Help Modus
     modules # listet alle Module des Systems auf
 
+***
+***
+
 ## Übungen
 
 Ganz am Anfang haben wir die Beispielprogramm über git-hub geladen. Du hast sie also auf dem raspi im Verzeichnis ***/home/pi/src***
 
-
-***
 
 
 ### 1_vorwiderstand
