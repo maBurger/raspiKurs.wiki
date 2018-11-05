@@ -2,48 +2,52 @@
 
 **Versionsverwaltungstool installieren**
 
-    sudo apt-get install git-core
+    pi@raspberry:~# sudo apt install git
 
 **Beispielsoftware für den Kurs installieren**
-    mkdir src
-    cd src
-    git clone https://github.com/maBurger/raspiKurs.git
+    pi@raspberry:~# mkdir src
+    pi@raspberry:~# cd src
+    pi@raspberry:~# git clone https://github.com/maBurger/raspiKurs.git
 
-**ipython**
-Es muss noch ein zusätzliches Paket installiert werden
+*Python*
 
-    ipython
-    ipython3
-    ipython-doc
+Um mit Python software oder Scrppte zu erstellen muss keine weitere Software installiert werden.
+Raspbian bringt bereits sehr viele nützliche Tools mit:
++ Python IDLE (Ein interaktiver Editor um Python Programe zu schreiben)
++ Python 2.7 (Die Sprache an sich. Sie ist bereits standartmäßig auf allen Linux Distros vorhanden)
++ Python 3.5 (Eine aktuellere Version. Sie ist bereits standartmäßig auf den meisten Linux Distros vorhanden)
 
-Das machen wir wieder mit dem Paketverwaltungstool
+Mehr Info: https://www.python.org/
 
-    sudo synaptic &
+Um zu Beginnen starten wir mit der Python IDLE.
+Dazu führen wir folgenden Befehl aus:
 
-Darin suchen wir pyhon und wählen dann die Pakete von oben aus.
+    pi@raspberry:~# idle-python3
 
-## 1 Interaktiver Modus
 
-Den Modus starten
+***
 
-    ipython3
+
+## 1 Interaktiver Modus (Die Python shell)
 
 In diesem Fenster können wir direkt python Befehle eingeben und bekommen sofort eine Antwort. Zum Beispiel
 
-    [1]: 2+5
-    Out[1]: 7
+    >>> 2+5
+    7
+
 
 ## 2 Blockbildung durch Einrücken
 
 Es gibt einige Befehle, die einen ganzen Block von Anweisungen einleitet, z.B. Verzweigungen mit **if**, Schleifen mit **for** und **while** oder Funktionsdefinitionen mit **def**. Diese Sprachelemente enden immer mit einem Doppelpunkt. Alle weiteren Anweisungen, die zum entsprechenden Block gehören, müssen eingerückt werden. Wir brauchen also keine Klammern wie zum Beispiel in der Programmierpsrache **C**
 
     Zum Beispiel
+
     def meineFunktion():
     --->Befehl 1
     --->Befehl 2
     --->Befehl 3
 
-    Hier ist die Funktion zu ende und das 'normale' Programm geht weiter.
+    Hier ist die Funktion zu Ende und das 'normale' Programm geht weiter.
 
 Die Einrückung geschieht immer mit vier Leerzeichen. In den meisten Editoren und er interaktiven python shell geht das automatisch.
 
@@ -55,19 +59,38 @@ Die Einrückung geschieht immer mit vier Leerzeichen. In den meisten Editoren un
 + lange Zahl
 + Fließkommazahl
 
+Python übernimmt die Zuordnung der Variablentypen automatisch für euch.
+
 **Strings** sind Zeichenketten.
 
 Folgende wichtigen Dinge kann man mit Strings machen
 
-+ Index, jedes Zeichen kann einzel angesprochen werden
-+ Index negativ, von hinten Anfangen
-+ Zusammensetzen, passiert mit '+'
-+ Wiederhlung, "test " * 3 = "test test test "
++ Index, jedes Zeichen kann einzeln angesprochen werden
+    >>> "Eine Zeichenkette"[0]
+    'E'
++ Index negativ, also von hinten Anfangen
+    >>> "Ein String"[-1]
+    'g'
++ Zusammensetzen, funktioniert mit '+'
+    >>> "abcdef" + "gh"
+    'abcdefgh'
++ Wiederhlung:
+    >>> "Eine Zeichenkette" * 3
+    'Eine ZeichenketteEine ZeichenketteEine Zeichenkette'
 + Slicing, string[2:4] gibt die Zeichen mit dem Index 2 - 3 zurück
+    >>> "123abc456"[3:5]
+    'abc'
 
 **Variablen**
 
 Variablen sind Behälter (Container) in denen bestimmte Werte aufbewart werden können.
+
+    >>> var1 = "Inhalt"
+    >>> var2 = 123
+    >>> print(var1)
+    'Inhalt'
+    >>> print(var2)
+    123
 
 ## Bedingte Anweisungen
 
@@ -84,23 +107,23 @@ Wird immer dann benötigt, wenn es unterschiedliche Dinge zu tun gibt oder wenn 
 
 **print**
 
-    print(abc)
+    >>> print("abc")
 
 Spezielle Formatierung:
 
-    [1]: print('{} ist {} Jahre alt.'.format('Raphi', 14))
-    Out[1]: 'Raphi ist 14 Jahre alt.'
+    >>> print('{} ist {} Jahre alt.'.format('Raphi', 14))
+    'Raphi ist 14 Jahre alt.'
 
-    [2] print('1/7 mit 3 Nachkommastellen {:.3f}'.format(1/7))
-    Out[2]: '1/7 mit 3 Nachkommastellen 0.143'
+    >>> print('1/7 mit 3 Nachkommastellen {:.3f}'.format(1/7))
+    '1/7 mit 3 Nachkommastellen 0.143'
 
 Hier kann man nachlesen wie das ganz genau geht:
 https://docs.python.org/3.5/library/string.html#format-string-syntax
 
 **input**
 
-    x = input("Wie ist Dein Name")
-    input gibt die Eingabe als einfachen Text zurück.
+    >>> x = input("Wie ist Dein Name? ")
+    #input() gibt die Eingabe als einfachen Text zurück oder speichert sie in eine Variable (hier x)
 
 ## Schleifen
 
@@ -110,14 +133,14 @@ Mit Schleifen können wir Dinge machen, die sehr oft wiederholt werden müssen. 
 
 Wenn wir von Anfang an wissen wie oft die Schleife wiederholt werden soll, dann ist diese Schleifenart die richtige.
 
-    for var in iterable:
-        # block
+    >>> for var in iterable:
+    ...    # block (Hier kann die Variable var verwendet werden)
 
 **Beispiel**
 
-    [10]: for in in range(1, 10):
-    ....:     print(i)
-    ....:
+    >>> for in in range(1, 10):
+    ....     print(i)
+    ....
           1
           2
           3
@@ -127,43 +150,47 @@ Wenn wir von Anfang an wissen wie oft die Schleife wiederholt werden soll, dann 
           7
           8
           9
-
+    >>> |
 
 ***while Schleife***
 
 diese Art von Schleife wird so lange wiederholt bis eine Bedingung erfüllt ist.
 
-    while bedingung:
-        anweisung
+    >>> while Bedingung:
+    ...    Anweisung
 
 ## Listen
 
 Eine Liste von 5 Zahlen wird mit eckigen Klammern definiert
 
-    l = [1, 2, 3, 4, 5]
+    >>> liste = [1, 2, 3, 4, 5]
 
 Einige wichtige Befehle für Listen
 
-+ löschen von Elementen: del l[2] oder del l[2:3]
-+ Anzahl der Listenelemente: len(l)
-+ Elemente hinzufügen: l.append(8)
++ Anzahl der Listenelemente: len(liste)
++ Elemente hinzufügen: liste.append(8)
++ Elemente herausziehen: liste.pop(8)
 + auf alle Elemente eine Funktion anwenden: l.map()
 
 ## Funktionen
 
 Wofür brauchen wir sie?
 
-+ Wenn man an mehreren Stelln im Programm das Selbe machen muss.
-+ um das Progrmm übersichlicht zu gestalten
++ Wenn man an mehreren Stellen im Programm das Selbe machen muss.
++ Um das Progrmm übersichtlicher zu gestalten.
 
 Wie werden sie aufgebaut?
 
-    def Funktionsname(para1, para2):
-        code
-
 **Ohne Rückgabe**
 
+    def Funktionsname(parameter1, parameter2):
+        code
+
 **Mit Rückgabewerte**
+
+    def Funktionsname(parameter1, parameter2):
+        code
+        return(ergebnis)
 
 ## Module in python
 
@@ -175,18 +202,17 @@ Um die Funktionen, die in einem externen Modul enthalten sind verwenden zu könn
 
 Zum Beispiel
 
-    In [20]: import math
-    In [21]: print(pi)
+    >>> import math
+    >>> print(pi)
     ---------------------------------------------------------------------------
     NameError                                 Traceback (most recent call last)
-    <ipython-input-21-5fd1868b3769> in <module>()
+    <python-input-21-5fd1868b3769> in <module>()
     ----> 1 print(pi)
     NameError: name 'pi' is not defined
-    In [22]: print(math.pi)
+
+    >>> print(math.pi)
     3.141592653589793
-    In [23]: from math import pi
-    In [24]: print(pi)
-    3.141592653589793
+
 
 Mit dem speziellen Import Befehl
 
@@ -194,9 +220,13 @@ Mit dem speziellen Import Befehl
 
 holt man sich einen kleinen Teil des Moduls und kann diesen kleinen Teil, dann direkt verwenden!
 
+    >>> from math import pi
+    >>> print(pi)
+    3.141592653589793
+
 **Modulliste**
 
-Jetzt ist es natütlich interessant welche Module in python vorhanden sind. Das kann man in der ipython3 interkativen Shell sehr leicht herausfinden:
+Jetzt ist es natütlich interessant welche Module in python vorhanden sind. Das kann man in der interkativen Shell sehr leicht herausfinden:
 
     help()  #man geht in den Help Modus
     modules # listet alle Module des Systems auf
@@ -204,6 +234,10 @@ Jetzt ist es natütlich interessant welche Module in python vorhanden sind. Das 
 ## Übungen
 
 Ganz am Anfang haben wir die Beispielprogramm über git-hub geladen. Du hast sie also auf dem raspi im Verzeichnis ***/home/pi/src***
+
+
+***
+
 
 ### 1_vorwiderstand
 
