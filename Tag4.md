@@ -11,7 +11,7 @@ Folgende Multi Media Center können auf dem raspbi eingesetzt werden und basiere
 + [OpenElec][OpenElec]
 + [Kodi][Kodi]
 
-Das sind alles Distributionen, d.h. es sind komplette Betriebssysteme wie das, welches wir installiert haben --> rasbian (siehe Tag1). Diese Betreibssysteme sind jedoch dahingehend optimiert, dass nur die Funktionen im Betriebssystem enthalten sind, die für den Medianserver auch wirklich benötigt werden. Alle anderen Funktionen und Dienste sind nur im Weg und verbrauchen Prozessorzeit.
+Das sind alles Distributionen, d.h. es sind komplette Betriebssysteme wie das, welches wir installiert haben --> raspbian (siehe Tag1). Diese Betreibssysteme sind jedoch dahingehend optimiert, dass nur die Funktionen im Betriebssystem enthalten sind, die für den Medianserver auch wirklich benötigt werden. Alle anderen Funktionen und Dienste sind nur im Weg und verbrauchen Prozessorzeit.
 
 Diese Distributionen starten direkt in die Oberfläche von Kodi ohne dass man irgendwelche anderen Programme laufen lassen kann.
 
